@@ -1,0 +1,4 @@
+helper/kaggle/.venv
+**/__pycache__
+video-edit/.venv
+video-edit/data/
